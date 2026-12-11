@@ -5,8 +5,8 @@ const LoanResult = ({ loanInformation, inputErrors }) => {
 
     if (Object.keys(inputErrors).length > 0) {
         return (
-            <div className="bg-white p-5 rounded-xl shadow-md border border-gray-100 space-y-5 flex justify-center items-center">
-                Enter Valid information
+            <div className="bg-white p-5 text-red-600 rounded-xl shadow-md border border-gray-100 space-y-5 flex justify-center items-center">
+            Enter Valid information
             </div>
         )
     }

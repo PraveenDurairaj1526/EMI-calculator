@@ -65,7 +65,7 @@ const CalculatorContainer = () => {
 
 
     return (
-        <div className='grid grid-cols-1 md:grid-cols-2 bg-gray-100 p-5 gap-4 rounded-md wrap-break-word'>
+        <div className='grid items-start grid-cols-1 md:grid-cols-2 bg-gray-100 p-5 gap-4 rounded-md wrap-break-word'>
             <LoanForm inputErrors={inputErrors} loan={loan} handleInputs={handleInputs} />
             <LoanResult loanInformation={loanInformation} inputErrors={inputErrors} />
         </div>
